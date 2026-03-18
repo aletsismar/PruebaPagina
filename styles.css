@@ -1,0 +1,60 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    overflow-x: hidden;
+}
+
+.section{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 3rem;
+    font-weight: bold;
+}
+
+.section-1{background-color:tomato;}
+.section-2{background-color:cornflowerblue;}
+.section-3{background-color:hotpink;}
+.section-4{background-color:lightgreen;}
+
+/*FIGURA*/
+
+.shape-fixed1{
+    position: fixed;
+    top: 15%;
+    left: 10%;
+    width: 100px;
+    height: 100px;
+    margin-top: -90px;
+    margin-left: -90px;
+
+    background-color: antiquewhite;
+    border: 6px solid black;
+    border-radius: 0%;
+    transform: rotate(0deg);
+
+    z-index: 1000;
+}
+
+.shape-move{
+    position: fixed;
+    top: 15%;
+    left: 10%;
+    width: 100px;
+    height: 100px;
+    margin-top: 500px;
+    margin-left: -90px;
+
+    background-color: antiquewhite;
+    border: 6px solid black;
+    border-radius: 0%;
+    transform: rotate(0deg);
+
+    z-index: 1000;
+}
